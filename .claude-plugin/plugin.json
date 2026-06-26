@@ -1,0 +1,6 @@
+{
+  "name": "claude-research-agent",
+  "description": "Многоисточниковый ресёрч-агент для Claude Code: MCP-сервер (arXiv, OpenAlex, GitHub, Hacker News, X/Grok) + скилл /research, который собирает источники с fan-out по подтемам и пишет структурированный отчёт с кликабельными цитатами в Markdown и читаемом HTML.",
+  "version": "0.1.0",
+  "keywords": ["research", "mcp", "arxiv", "openalex", "github", "report", "deep-research"]
+}

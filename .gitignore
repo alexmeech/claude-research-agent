@@ -1,0 +1,11 @@
+# секреты — НИКОГДА не коммитить
+.env
+server/.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# генерируемые отчёты
+research-reports/
